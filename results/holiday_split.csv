@@ -1,0 +1,11 @@
+model,nov_dec,rest
+combo,0.06232,0.03911
+lgbm_global,0.07484,0.04327
+lgbm_global_resid,0.04684,0.04167
+lgbm_global_resid_exog,0.04742,0.04213
+naive,0.24923,0.09802
+ridge_global,0.03925,0.04540
+ridge_global_exog,0.03884,0.04422
+ridge_local,0.09802,0.05300
+snaive,0.07876,0.05551
+snaive_yoy,0.08228,0.04052
